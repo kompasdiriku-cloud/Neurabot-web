@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="47" height="70" viewBox="0 0 47 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mask group">
+<mask id="mask0_0_1015" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="47" height="70">
+<g id="Group">
+<path id="Vector" d="M0 0H47V70H0V0Z" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask0_0_1015)">
+<path id="Vector_2" d="M6.06658 48.1365C13.0635 52.015 2.77792 40.1052 14.0472 21.1981C25.3253 2.29581 41.4539 6.79983 34.0688 2.36324C26.6926 -2.06851 15.9716 1.1013 6.07612 17.3856C-0.930456 28.8913 -0.930379 44.2581 6.06658 48.1365Z" fill-rule="evenodd" clip-rule="evenodd" fill="#DEE0FF"/>
+</g>
+</g>
+</svg>

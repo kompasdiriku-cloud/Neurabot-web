@@ -1,0 +1,94 @@
+@import 'tailwindcss';
+
+@font-face { font-family: "Font Awesome 5 Brands:Regular"; src: url("https://static.figma.com/font/Font%20Awesome%205%20Brands-Regular-400_1") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Font Awesome 5 Free:Solid"; src: url("https://static.figma.com/font/Font%20Awesome%205%20Free-Solid-900_1") format("woff2"); font-weight: 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Geist Mono:Bold"; src: url("https://static.figma.com/font/GeistMono_wght__1") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Geist Mono:Medium"; src: url("https://static.figma.com/font/GeistMono_wght__1") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Geist:Bold"; src: url("https://static.figma.com/font/Geist_wght__1") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Geist:Medium"; src: url("https://static.figma.com/font/Geist_wght__1") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Geist:Regular"; src: url("https://static.figma.com/font/Geist_wght__1") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Geist:SemiBold"; src: url("https://static.figma.com/font/Geist_wght__1") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Inter:Italic"; src: url("https://static.figma.com/font/Inter_1") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Noto Sans Math:Regular"; src: url("https://static.figma.com/font/NotoSansMath-Regular_1") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Noto Sans Symbols2:Regular"; src: url("https://static.figma.com/font/NotoSansSymbols2-Regular_5") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Noto Sans Symbols:Regular"; src: url("https://static.figma.com/font/NotoSansSymbols-VF_2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Noto Sans:Regular"; src: url("https://static.figma.com/font/NotoSans-VF_3") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+
+@theme {
+  --font-regular: "Geist:Regular", Arial, sans-serif;
+  --font-medium-face: "Geist:Medium", Arial, sans-serif;
+  --font-semi: "Geist:SemiBold", Arial, sans-serif;
+  --font-bold-face: "Geist:Bold", Arial, sans-serif;
+  --font-mono-face: "Geist Mono:Medium", monospace;
+  --font-mono-bold: "Geist Mono:Bold", monospace;
+  --font-inter: "Inter:Italic", Arial, sans-serif;
+  --font-solid: "Font Awesome 5 Free:Solid";
+  --font-brands: "Font Awesome 5 Brands:Regular";
+
+  --color-brand: #2349dd;
+  --color-brand-strong: #0338c0;
+  --color-brand-hover: #022c9c;
+  --color-brand-lime: #d1dc05;
+  --color-platform-brand: #0637c1;
+  --color-platform-muted: #cbd9ff;
+  --color-platform-nav: #e3ebff;
+  --color-badge-dot: #e11d48;
+  --color-danger: #b91c1c;
+  --color-danger-subtle: #fef2f2;
+  --color-viewer-bg: #16151d;
+  --color-viewer-surface: #23222d;
+  --color-viewer-hover: #2f2e3b;
+  --color-viewer-accent: #6d28d9;
+  --color-viewer-success-bg: #e6f9ef;
+  --color-viewer-success: #0f766e;
+  --color-viewer-selected: #edf3ff;
+  --color-switch-off: #64748b;
+  --color-surface-page: #f9f8f9;
+  --color-surface-subtle: #f7f9fc;
+  --color-surface-muted: #f1f3f6;
+  --color-surface-tint: #eef3ff;
+  --color-surface-section: #edf1f7;
+  --color-border-subtle: #dee4ed;
+  --color-border-control: #7d899b;
+  --color-text-primary: #090d18;
+  --color-text-secondary: #3f495a;
+  --color-text-muted: #525e70;
+}
+
+@utility font-medium-face { font-family: var(--font-medium-face); font-weight: 500; }
+@utility font-semi { font-family: var(--font-semi); font-weight: 600; }
+@utility font-bold-face { font-family: var(--font-bold-face); font-weight: 700; }
+@utility font-mono-face { font-family: var(--font-mono-face); font-weight: 500; }
+@utility font-mono-bold { font-family: var(--font-mono-bold); font-weight: 700; }
+@utility font-solid { font-family: var(--font-solid); font-weight: 900; }
+@utility font-brands { font-family: var(--font-brands); font-weight: 400; }
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+    scroll-padding-block-start: 4.5rem;
+  }
+
+  body {
+    background: var(--color-surface-page);
+    color: var(--color-text-primary);
+    font-family: var(--font-regular);
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid var(--color-brand-strong);
+    outline-offset: 2px;
+  }
+
+  [data-surface='brand'] :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline-color: #ffffff;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}

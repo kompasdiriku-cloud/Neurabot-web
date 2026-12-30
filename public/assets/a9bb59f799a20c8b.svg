@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="810" height="530" viewBox="0 0 810 530" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse id="Pencahayaan latar" cx="405" cy="265" rx="405" ry="265" fill="url(#paint0_radial_0_1046)"/>
+<defs>
+<radialGradient id="paint0_radial_0_1046" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(405 265) scale(445.055 278.947)">
+<stop stop-color="white" stop-opacity="0.97"/>
+<stop offset="0.62" stop-color="#F1F5FF" stop-opacity="0.58"/>
+<stop offset="1" stop-color="#E4EAF5" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>
